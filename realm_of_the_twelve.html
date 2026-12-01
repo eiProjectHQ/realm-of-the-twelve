@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Realm of the Twelve</title>
-<!-- Realm of the Twelve — A Times Tables Adventure. Version 2.0 (Stage 7 build), built 30 November 2026.
+<!-- Realm of the Twelve — A Times Tables Adventure. Version 2.0 (Stage 7 build), built 1 December 2026.
      One self-contained file: all styles, code and painted images are inside it (brief, Fixed technical rules).
      It talks to two addresses only: its own save service (3.7) and the parent panel page (A2.7). -->
 <style>
@@ -1132,7 +1132,7 @@ const ASSETS = {"avatar_girls_L0_african":"data:image/webp;base64,UklGRvohAQBXRU
 const ASSET_SIZES = {"avatar_girls_L0_african":{"w":512,"h":955,"box":[44,172,415,940]},"avatar_girls_L0_south_asian":{"w":512,"h":955,"box":[37,179,429,940]},"avatar_girls_L0_european":{"w":512,"h":955,"box":[25,176,424,940]},"avatar_girls_L0_east_asian":{"w":512,"h":955,"box":[73,184,445,940]},"avatar_girls_L1_african":{"w":512,"h":955,"box":[49,180,416,940]},"avatar_girls_L1_south_asian":{"w":512,"h":955,"box":[50,184,423,940]},"avatar_girls_L1_european":{"w":512,"h":955,"box":[27,172,423,940]},"avatar_girls_L1_east_asian":{"w":512,"h":955,"box":[65,183,442,940]},"avatar_girls_L2_african":{"w":512,"h":955,"box":[45,172,416,940]},"avatar_girls_L2_south_asian":{"w":512,"h":955,"box":[49,190,427,940]},"avatar_girls_L2_european":{"w":512,"h":955,"box":[16,173,426,940]},"avatar_girls_L2_east_asian":{"w":512,"h":955,"box":[63,183,440,940]},"avatar_girls_L3_african":{"w":512,"h":955,"box":[41,180,427,940]},"avatar_girls_L3_south_asian":{"w":512,"h":955,"box":[44,190,427,940]},"avatar_girls_L3_european":{"w":512,"h":955,"box":[18,177,430,940]},"avatar_girls_L3_east_asian":{"w":512,"h":955,"box":[53,187,441,940]},"avatar_girls_L4_african":{"w":512,"h":955,"box":[38,182,441,940]},"avatar_girls_L4_south_asian":{"w":512,"h":955,"box":[48,191,438,940]},"avatar_girls_L4_european":{"w":512,"h":955,"box":[13,174,439,940]},"avatar_girls_L4_east_asian":{"w":512,"h":955,"box":[49,186,441,940]},"avatar_girls_L5_african":{"w":512,"h":955,"box":[74,203,416,940]},"avatar_girls_L5_south_asian":{"w":512,"h":955,"box":[78,191,416,940]},"avatar_girls_L5_european":{"w":512,"h":955,"box":[33,176,424,940]},"avatar_girls_L5_east_asian":{"w":512,"h":955,"box":[79,189,417,940]},"avatar_girls_L6_african":{"w":512,"h":955,"box":[79,192,414,940]},"avatar_girls_L6_south_asian":{"w":512,"h":955,"box":[77,163,416,940]},"avatar_girls_L6_european":{"w":512,"h":955,"box":[32,150,411,940]},"avatar_girls_L6_east_asian":{"w":512,"h":955,"box":[83,159,421,940]},"avatar_girls_L7_african":{"w":512,"h":955,"box":[65,128,421,940]},"avatar_girls_L7_south_asian":{"w":512,"h":955,"box":[63,112,422,940]},"avatar_girls_L7_european":{"w":512,"h":955,"box":[31,74,431,940]},"avatar_girls_L7_east_asian":{"w":512,"h":955,"box":[61,73,435,940]},"avatar_girls_L8_african":{"w":512,"h":955,"box":[55,127,467,939]},"avatar_girls_L8_south_asian":{"w":512,"h":955,"box":[63,95,441,940]},"avatar_girls_L8_european":{"w":512,"h":955,"box":[32,56,460,940]},"avatar_girls_L8_east_asian":{"w":512,"h":955,"box":[59,54,446,940]},"avatar_boys_L0_african":{"w":512,"h":955,"box":[68,168,436,940]},"avatar_boys_L0_south_asian":{"w":512,"h":955,"box":[41,161,417,940]},"avatar_boys_L0_european":{"w":512,"h":955,"box":[58,166,448,940]},"avatar_boys_L0_east_asian":{"w":512,"h":955,"box":[56,157,430,940]},"avatar_boys_L1_african":{"w":512,"h":955,"box":[76,178,435,940]},"avatar_boys_L1_south_asian":{"w":512,"h":955,"box":[47,168,425,940]},"avatar_boys_L1_european":{"w":512,"h":955,"box":[64,178,446,939]},"avatar_boys_L1_east_asian":{"w":512,"h":955,"box":[57,162,426,939]},"avatar_boys_L2_african":{"w":512,"h":955,"box":[89,175,433,940]},"avatar_boys_L2_south_asian":{"w":512,"h":955,"box":[58,167,414,940]},"avatar_boys_L2_european":{"w":512,"h":955,"box":[76,183,444,940]},"avatar_boys_L2_east_asian":{"w":512,"h":955,"box":[70,169,422,940]},"avatar_boys_L3_african":{"w":512,"h":955,"box":[88,173,438,939]},"avatar_boys_L3_south_asian":{"w":512,"h":955,"box":[60,172,419,940]},"avatar_boys_L3_european":{"w":512,"h":955,"box":[75,185,442,939]},"avatar_boys_L3_east_asian":{"w":512,"h":955,"box":[68,169,423,941]},"avatar_boys_L4_african":{"w":512,"h":955,"box":[97,172,426,940]},"avatar_boys_L4_south_asian":{"w":512,"h":955,"box":[79,177,409,940]},"avatar_boys_L4_european":{"w":512,"h":955,"box":[93,183,418,940]},"avatar_boys_L4_east_asian":{"w":512,"h":955,"box":[85,169,411,940]},"avatar_boys_L5_african":{"w":512,"h":955,"box":[75,167,441,940]},"avatar_boys_L5_south_asian":{"w":512,"h":955,"box":[56,177,422,940]},"avatar_boys_L5_european":{"w":512,"h":955,"box":[71,189,437,940]},"avatar_boys_L5_east_asian":{"w":512,"h":955,"box":[69,175,426,940]},"avatar_boys_L6_african":{"w":512,"h":955,"box":[80,122,442,940]},"avatar_boys_L6_south_asian":{"w":512,"h":955,"box":[59,130,421,940]},"avatar_boys_L6_european":{"w":512,"h":955,"box":[81,140,449,940]},"avatar_boys_L6_east_asian":{"w":512,"h":955,"box":[73,130,424,940]},"avatar_boys_L7_african":{"w":512,"h":955,"box":[85,60,441,940]},"avatar_boys_L7_south_asian":{"w":512,"h":955,"box":[64,72,421,940]},"avatar_boys_L7_european":{"w":512,"h":955,"box":[86,85,443,940]},"avatar_boys_L7_east_asian":{"w":512,"h":955,"box":[78,72,424,940]},"avatar_boys_L8_african":{"w":512,"h":955,"box":[64,22,488,941]},"avatar_boys_L8_south_asian":{"w":512,"h":955,"box":[62,28,446,940]},"avatar_boys_L8_european":{"w":512,"h":955,"box":[71,45,470,940]},"avatar_boys_L8_east_asian":{"w":512,"h":955,"box":[60,59,464,940]},"quill_pose_1":{"w":401,"h":572,"box":[21,15,379,559]},"quill_pose_2":{"w":401,"h":572,"box":[13,16,388,559]},"quill_pose_3":{"w":401,"h":572,"box":[27,15,373,559]},"quill_pose_4":{"w":401,"h":572,"box":[21,13,380,559]},"map_terrain":{"w":1228,"h":1191,"box":null},"map_water":{"w":1228,"h":1191,"box":null},"cert_border_light":{"w":1492,"h":1055,"box":null},"cert_border_grand":{"w":1492,"h":1055,"box":null},"bg_title":{"w":1671,"h":941,"box":null},"story_1":{"w":1672,"h":941,"box":null},"story_2":{"w":1672,"h":941,"box":null},"story_3":{"w":1672,"h":941,"box":null},"story_4":{"w":1672,"h":941,"box":null},"story_5":{"w":1672,"h":941,"box":null},"story_6":{"w":1672,"h":940,"box":null},"bg_menu_camp":{"w":1672,"h":941,"box":null},"bg_menu_council":{"w":1672,"h":941,"box":null},"bg_menu_hall":{"w":1672,"h":941,"box":null},"bg_battle":{"w":1672,"h":941,"box":null},"bg_debrief":{"w":1672,"h":941,"box":null},"bg_promotion":{"w":1672,"h":941,"box":null},"bg_demotion":{"w":1672,"h":941,"box":null},"bg_milestone_L7":{"w":1672,"h":941,"box":null},"bg_milestone_L8":{"w":1672,"h":941,"box":null},"bg_record_desk":{"w":1672,"h":941,"box":null},"bg_cert_table":{"w":1672,"h":941,"box":null},"bg_map_desk":{"w":1672,"h":941,"box":null},"destiny_emperor":{"w":1254,"h":1254,"box":null},"destiny_empress":{"w":1254,"h":1254,"box":null},"village_1":{"w":1536,"h":1024,"box":[51,78,1506,949]},"village_2":{"w":1536,"h":1024,"box":[52,46,1514,1024]},"village_3":{"w":1536,"h":1024,"box":[48,9,1502,1007]},"event_conquest_01":{"w":696,"h":392,"box":null},"event_conquest_02":{"w":696,"h":392,"box":null},"event_conquest_03":{"w":696,"h":392,"box":null},"event_conquest_04":{"w":696,"h":392,"box":null},"event_conquest_05":{"w":696,"h":392,"box":null},"event_conquest_06":{"w":696,"h":392,"box":null},"event_conquest_07":{"w":696,"h":392,"box":null},"event_conquest_08":{"w":696,"h":392,"box":null},"event_domain_01":{"w":696,"h":392,"box":null},"event_domain_02":{"w":696,"h":392,"box":null},"event_domain_03":{"w":696,"h":392,"box":null},"event_domain_04":{"w":696,"h":392,"box":null},"event_domain_05":{"w":696,"h":392,"box":null},"event_domain_06":{"w":696,"h":392,"box":null},"event_domain_07":{"w":696,"h":392,"box":null},"event_domain_08":{"w":696,"h":392,"box":null},"event_domain_09":{"w":696,"h":392,"box":null},"event_domain_10":{"w":696,"h":392,"box":null},"event_domain_11":{"w":696,"h":392,"box":null},"event_domain_12":{"w":696,"h":392,"box":null},"event_domain_13":{"w":696,"h":392,"box":null},"event_domain_14":{"w":696,"h":392,"box":null},"event_domain_15":{"w":696,"h":392,"box":null},"event_domain_16":{"w":696,"h":392,"box":null},"event_domain_17":{"w":696,"h":392,"box":null},"event_domain_18":{"w":696,"h":392,"box":null},"event_domain_19":{"w":696,"h":392,"box":null},"event_domain_20":{"w":696,"h":392,"box":null},"event_domain_21":{"w":696,"h":392,"box":null},"event_domain_22":{"w":696,"h":392,"box":null},"event_domain_23":{"w":696,"h":392,"box":null},"event_domain_24":{"w":696,"h":392,"box":null},"event_domain_25":{"w":696,"h":392,"box":null},"event_village_01":{"w":696,"h":392,"box":null},"event_village_02":{"w":696,"h":392,"box":null},"event_village_03":{"w":696,"h":392,"box":null},"event_village_04":{"w":696,"h":392,"box":null},"event_village_05":{"w":696,"h":392,"box":null},"event_village_06":{"w":696,"h":392,"box":null},"event_village_07":{"w":696,"h":392,"box":null},"event_village_08":{"w":696,"h":392,"box":null},"event_village_09":{"w":696,"h":392,"box":null},"event_village_10":{"w":696,"h":392,"box":null},"event_village_11":{"w":696,"h":392,"box":null},"event_village_12":{"w":696,"h":392,"box":null},"event_village_13":{"w":696,"h":392,"box":null},"event_village_14":{"w":696,"h":392,"box":null},"event_village_15":{"w":696,"h":392,"box":null},"event_village_16":{"w":696,"h":392,"box":null},"event_village_17":{"w":696,"h":392,"box":null},"event_village_18":{"w":696,"h":392,"box":null},"event_village_19":{"w":696,"h":392,"box":null},"event_village_20":{"w":696,"h":392,"box":null},"event_village_21":{"w":696,"h":392,"box":null},"event_village_22":{"w":696,"h":392,"box":null},"event_village_23":{"w":696,"h":392,"box":null},"event_village_24":{"w":696,"h":392,"box":null},"event_village_25":{"w":696,"h":392,"box":null}};
 
 const GAME_VERSION = "2.0 (Stage 7 build)";
-const BUILD_DATE = "30 November 2026";
+const BUILD_DATE = "1 December 2026";
 const SAVE_SERVICE_URL = "https://script.google.com/macros/s/AKfycbxQ8brOldRcPiwjljNp2LKAf3Zm6p2qzBEVbcJ0hSO6oFCgRVYBTAFED1DK1EwrrhhNCw/exec";     // the save service (3.7), from build/targets.json
 const PARENT_PANEL_URL = "https://realmpromo.eiprojecthq.com/";     // the parent panel page (A2.7), from build/targets.json
 </script>
@@ -1916,7 +1916,7 @@ const PARENT_PANEL_URL = "https://realmpromo.eiprojecthq.com/";     // the paren
       main = "The Twelvefold Light shines across the Realm. You have earned the title of " + titleFor(7, destiny) + ", " + name +
         ". Will you end your campaign, or continue towards the Realm’s highest honour?";
     } else if (debrief.screen === "milestone8") {
-      main = "Congratulations! The Twelvefold Light now blazes across every village in every Domain! The Realm bestows its highest honour upon you—the Crown and Sceptre of the Twelve.";
+      main = "Congratulations! The Twelvefold Light now blazes across every village in every Domain! The Realm bestows its highest honour upon you - the Crown and Sceptre of the Twelve.";
     } else if (debrief.screen === "demotion") {
       main = "I’m so sorry, but after a tough battle your rank has fallen. Your journey is far from over. Strengthen the Realm and you can rise again.";
     } else {
@@ -2137,7 +2137,7 @@ const STORY_PANELS = [
   {
     "title": "The Realm of the Twelve",
     "text": [
-      "Before us lies the Realm of the Twelve—twelve great Domains, each containing twelve villages. At the heart of every village rests an ancient Starstone, inscribed with its own multiplication fact."
+      "Before us lies the Realm of the Twelve - twelve great Domains, each containing twelve villages. At the heart of every village rests an ancient Starstone, inscribed with its own multiplication fact."
     ],
     "background": "story_1",
     "stones": [
@@ -2160,7 +2160,7 @@ const STORY_PANELS = [
   {
     "title": "Awakening the Starstones",
     "text": [
-      "Your knowledge can awaken the Starstones and help protect the villages of the Realm. Discover uncharted villages, then help them grow into outposts, settlements and strongholds, until every village becomes royal territory—strong, flourishing and protected by the Twelvefold Light."
+      "Your knowledge can awaken the Starstones and help protect the villages of the Realm. Discover uncharted villages, then help them grow into outposts, settlements and strongholds, until every village becomes royal territory - strong, flourishing and protected by the Twelvefold Light."
     ],
     "background": "story_3",
     "stones": [
@@ -2183,7 +2183,7 @@ const STORY_PANELS = [
   {
     "title": "How Battles Work",
     "text": [
-      "Answer each village’s multiplication fact before the countdown ends to make its Starstone shine brighter. A correct answer after time runs out keeps its light steady. A mistake may dim it a little—but no Starstone is ever lost, and together we can always rekindle it."
+      "Answer each village’s multiplication fact before the countdown ends to make its Starstone shine brighter. A correct answer after time runs out keeps its light steady. A mistake may dim it a little - but no Starstone is ever lost, and together we can always rekindle it."
     ],
     "background": "story_5",
     "stones": [
@@ -2204,7 +2204,7 @@ const STORY_PANELS = [
   {
     "title": "The Journey Ahead",
     "text": [
-      "As the Twelvefold Light returns, your title will rise. Through courage, practice and service to the Realm, you can become Emperor or Empress—and perhaps one day wield the Crown and Sceptre of the Twelve as Grand Emperor or Grand Empress.",
+      "As the Twelvefold Light returns, your title will rise. Through courage, practice and service to the Realm, you can become Emperor or Empress - and perhaps one day wield the Crown and Sceptre of the Twelve as Grand Emperor or Grand Empress.",
       "The Villages of the Realm are waiting for your leadership, Explorer. Shall we begin?"
     ],
     "background": "story_6",
@@ -3352,12 +3352,12 @@ Screens.profileSetup = function (step, options) {
     });
     const field = (label, c) => el("div", { class: "code-field" }, [el("label", { for: c.id, text: label }), el("span", { class: "input-wrap" }, c)]);
     content = [
-      el("p", { class: "speech", text: "My name is Quill, and I will be your Chief Advisor as you navigate the Realm of the Twelve. But first—what shall the Realm call you?" }),
+      el("p", { class: "speech", text: "My name is Quill, and I will be your Chief Advisor as you navigate the Realm of the Twelve. But first - what shall the Realm call you?" }),
       el("label", { for: "name-input", class: "visually-hidden", text: "Your name" }),
       el("span", { class: "input-wrap" }, input),
       el("p", { class: "speech code-ask", text: "You’ll need a save code to save your progress in the game." }),
       el("div", { class: "code-fields" }, [field("Choose your save code", code1), field("Type it again", code2)]),
-      el("p", { class: "code-hint", id: "code-hint", text: "4–12 letters and numbers" }),
+      el("p", { class: "code-hint", id: "code-hint", text: "4-12 letters and numbers" }),
       error,
       el("div", { class: "controls row" }, [
         el("button", { class: "btn btn-secondary", onclick: () => Game.backFromSetup(), text: "Back" }), cont,
@@ -3638,7 +3638,7 @@ Screens.saveCodeScreen = function () {
 
   // Strength colours (A2.6.1), one per Village Control stage.
   const COLOUR = { uncharted: "#B7AA91", discovered: "#E4C96F", outpost: "#D58A32", settlement: "#55947C", stronghold: "#4169A8", royal: "#70459A" };
-  const RANGE = { uncharted: "0–15", discovered: "20–35", outpost: "40–55", settlement: "60–75", stronghold: "80–85", royal: "90–100" };
+  const RANGE = { uncharted: "0-15", discovered: "20-35", outpost: "40-55", settlement: "60-75", stronghold: "80-85", royal: "90-100" };
   const LEGEND_ORDER = ["uncharted", "discovered", "outpost", "settlement", "stronghold", "royal"];
 
   function rgba(hex, a) {
@@ -3817,7 +3817,7 @@ Screens.saveCodeScreen = function () {
     UI.ornateFrame(sheet, { crest: false, band: false, cornerScale: 0.62 });
 
     // ---------------------------------------------------------------- information panel
-    const plate = UI.fitText(el("div", { class: "plate-name map-plate", id: "map-player", text: title + " " + g.name + " – Level " + g.level }), 26, 17);
+    const plate = UI.fitText(el("div", { class: "plate-name map-plate", id: "map-player", text: title + " " + g.name + " - Level " + g.level }), 26, 17);
     const bubbleText = el("p", { id: "map-quill-says" });
     const bubble = el("div", { class: "speech-bubble map-bubble tail-right" }, bubbleText);
     const details = el("div", { class: "map-details", id: "map-details", "aria-live": "polite" });
@@ -3825,7 +3825,7 @@ Screens.saveCodeScreen = function () {
       el("div", { class: "legend-row" }, [el("span", { class: "swatch stage-" + k, style: { background: rgba(COLOUR[k], 0.85) } }),
         el("span", { class: "range", text: RANGE[k] }), el("span", { class: "desc", text: L().STAGES.find((s) => s.key === k).label })])));
     // A2.6.1 (brief Q): the Unknown Territory row (no score range), shown while there is fog on the map
-    if (anyFog) legend.prepend(el("div", { class: "legend-row unknown" }, [fogSwatch(), el("span", { class: "range", text: "—" }), el("span", { class: "desc", text: UNKNOWN })]));
+    if (anyFog) legend.prepend(el("div", { class: "legend-row unknown" }, [fogSwatch(), el("span", { class: "range", text: "-" }), el("span", { class: "desc", text: UNKNOWN })]));
     if (anyFog) legend.classList.add("seven");     // seven rows: set closer so the action button keeps its place (review 1.1-F1)
     const action = el("div", { class: "map-action" });
     const panel = el("aside", { class: "map-panel", tabindex: "-1", autofocus: mode === "choose" }, [
@@ -4327,7 +4327,7 @@ const VillageArt = (function () {
     UI.showScreen(el("section", { class: "screen debrief", id: "screen-debrief", "aria-label": "Battle debrief" }, [
       el("div", { class: "menu-profile debrief-who" }, [
         UI.medallion(g.avatar, d.levelBefore, 150, "Your avatar"),
-        el("div", { class: "menu-plates" }, UI.fitText(el("div", { class: "plate-name", id: "debrief-player", text: title + " " + g.name + " – Level " + d.levelBefore }), 26, 17)),
+        el("div", { class: "menu-plates" }, UI.fitText(el("div", { class: "plate-name", id: "debrief-player", text: title + " " + g.name + " - Level " + d.levelBefore }), 26, 17)),
       ]),
       UI.quill(2, 175, 892, 520),
       UI.speechBubble(L().realmImpactSentence(d.changes, title, g.name, d.counts), "debrief-bubble", "bottom-left"),
@@ -4742,7 +4742,7 @@ const Certificate = (function () {
     const result = await UI.formDialog("Change Save Code", [
       el("p", { class: "dialog-say", text: CODE_SAY }),
       el("div", { class: "code-fields" }, [field("New save code", code1), field("Type it again", code2)]),
-      el("p", { class: "code-hint", id: "code-change-hint", text: "4–12 letters and numbers" }),
+      el("p", { class: "code-hint", id: "code-change-hint", text: "4-12 letters and numbers" }),
       error,
     ], "Save", "Cancel", () => {
       const message = L().saveCodeError(code1.value);                 // the same rules and messages as Stage 1 (A2.8)
